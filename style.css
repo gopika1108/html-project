@@ -1,0 +1,33 @@
+body {
+    font-family: 'Times New Roman', Times, serif;
+    background: 0lvb;
+    color: rgb(15, 33, 103);
+    border:5px;
+    
+background-color: azure;
+}
+
+form {
+    width: 90%;
+    max-width: 500px;
+    margin:20px;
+    border-radius: 10px;
+    text-align:left;
+    border:20px;
+     
+    box-shadow:  blanchedalmond;
+}
+label {
+    display:block;
+    font-weight: bold;
+}
+input type{
+    border:dashed;
+    text-align:justify;
+     padding: 5px 20px;
+
+}
+button {
+    background-color: blanchedalmond;
+    cursor: pointer;
+}
